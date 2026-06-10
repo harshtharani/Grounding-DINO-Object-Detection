@@ -1,0 +1,7 @@
+groundingdino-py
+torch
+torchvision
+opencv-python
+numpy
+supervision==0.6.0
+pillow
